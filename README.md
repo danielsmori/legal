@@ -13,6 +13,7 @@ Privacy policies, terms of service, and support pages for apps published by dani
 ## Combinação da Sorte
 
 - [Política de Privacidade](./combinacao-da-sorte/privacy-policy-pt-BR.md)
+- [Termos de Uso](./combinacao-da-sorte/terms-of-service-pt-BR.md)
 - [Suporte](./combinacao-da-sorte/support.md)
 
 ## Falou
