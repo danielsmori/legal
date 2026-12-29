@@ -28,6 +28,11 @@ Privacy policies, terms of service, and support pages for apps published by dani
 - [Terms of Service](./frames/terms-of-service.md)
 - [Support](./frames/support.md)
 
+## Sumlines
+
+- [Privacy Policy](./sumlines/privacy-policy.md)
+- [Support](./sumlines/support.md)
+
 ---
 
 Questions: [danmoriyt@gmail.com](mailto:danmoriyt@gmail.com)
