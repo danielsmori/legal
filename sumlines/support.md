@@ -38,7 +38,7 @@ Open **Recently deleted** at the bottom of the sheet list and tap **Put back**. 
 
 ### Are my sheets backed up?
 
-They are part of your own iPhone backup, if you have it turned on. Deleting the app deletes its sheets.
+They are part of your own iPhone backup, if you have it turned on. You can also save them all to one file: **Settings and help**, then **Save a backup**. Deleting the app deletes its sheets.
 
 ### How do I get a refund?
 
